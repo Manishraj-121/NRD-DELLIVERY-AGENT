@@ -1,7 +1,7 @@
 import React, { useEffect, useState, useRef } from "react";
 import { useParams } from "react-router-dom";
 
-const API = "http://localhost:8000";
+const API =import.meta.env.VITE_API_URL || "http://localhost:8000";
 
 const QUICK_REPLIES = {
   UNREACHABLE:   ["Redeliver today", "Redeliver tomorrow", "Pick a slot"],
